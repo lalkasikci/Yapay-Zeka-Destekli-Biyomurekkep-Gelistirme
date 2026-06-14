@@ -1,0 +1,3 @@
+sample_id,PU_ratio,Cas_ratio,BT_ratio,nozzle_diameter_mm,print_speed,injection_speed,temperature,shear_rate,viscosity,shear_stress,printability_score,filament_stability,collapse_status,compressive_strength_MPa,water_uptake_percent,weight_loss_percent,cell_viability_percent,optimum_label,total_ratio
+S1,40,20,40,0.4,10,5,25,10,1250,300,0.82,good,no,2.5,45,12,88,1,100
+S2,30,30,40,0.4,15,6,25,10,2100,420,0.6,medium,yes,1.8,55,18,74,0,100
