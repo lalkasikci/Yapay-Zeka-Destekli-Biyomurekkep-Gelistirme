@@ -1,0 +1,6 @@
+sample_id,formulation_name,material_system,bioglass_percent,low_shear_rate_1_s,low_shear_viscosity_mean_Pa_s,low_shear_viscosity_std_Pa_s,printing_shear_viscosity_mean_Pa_s,printing_shear_viscosity_std_Pa_s
+LIT_1,GAH,GAH-BG,0.0,0.016,1682.0,129.0,29.0,1.0
+LIT_2,GAH-BG 2%,GAH-BG,2.0,0.016,1503.0,118.0,27.0,2.0
+LIT_3,GAH-BG 4%,GAH-BG,4.0,0.016,1780.0,34.0,27.0,1.0
+LIT_4,GAH-BG 6%,GAH-BG,6.0,0.016,920.0,108.0,26.0,1.0
+LIT_5,GAH-BG 8%,GAH-BG,8.0,0.016,824.0,4.0,20.0,1.0
